@@ -1,0 +1,32 @@
+[project]
+name = "s2k-mcp-server"
+version = "0.1.0"
+description = "MCP Server for IBM S2K database with natural language query translation"
+authors = [{name = "Your Name"}]
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "pyodbc>=5.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
